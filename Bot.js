@@ -5,14 +5,14 @@ function createBot() {
         host: 'BENQQSMP.aternos.me', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
         port: 19132,
                 // Puerto predeterminado de Minecraft
-        username: 'AFKBOT',    // Nombre genérico del bot/NPC dentro del juego
+        username: 'BENQQBOT',    // Nombre genérico del bot/NPC dentro del juego
         version: false              // Autodetecta la versión exacta del servidor (1.8 a 1.21+)
     });
 
     bot.on('spawn', () => {
         console.log(`[NPC] El bot ha aparecido correctamente en el mapa.`);
         // Si tu servidor No-Premium requiere contraseña, descomenta la línea de abajo:
-        // setTimeout(() => bot.chat('/login erickJKN'), 4000);
+        // setTimeout(() => bot.chat('/login BenqqBot'), 4000);
     });
 
     bot.on('login', () => {
